@@ -1,0 +1,4 @@
+n=20; alpha=beta=1000; x0=20+750i.
+P has degree 18 and all 19 coefficients are positive.
+Coefficient and factor expansions agree for P(x0) and P'(x0).
+Re(P'(x0) * conjugate(P(x0))) < 0 in exact integer arithmetic.

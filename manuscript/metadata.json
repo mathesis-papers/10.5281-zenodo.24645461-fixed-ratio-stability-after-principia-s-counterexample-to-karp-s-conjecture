@@ -1,0 +1,15 @@
+{
+  "id": "karp1203",
+  "revision": 2,
+  "problem_ids": ["karp1203"],
+  "topic": "Karp's Conjecture 2 on Hurwitz stability of rising-factorial Toeplitz polynomials",
+  "title": "Fixed-ratio stability after Principia's counterexample to Karp's Conjecture 2",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "Extending the counterexample of Principia Math In Progress (public by 27 October 2026, MathDB 323157, Task 1) to Karp's Hurwitz-stability Conjecture 2 (arXiv:1203.1482v1, p. 2), we give an exact right-half-plane root count for a family at sufficiently large shifts of any fixed positive ratio. At a critical ratio the roots that limit to the imaginary axis move to the left. Equal shifts maximize the count, and instability in the family is possible from n = 20 onwards. The inputs are Pólya frequency sequences and the polynomials have positive coefficients.",
+  "summary": "A written proof gives the exact root count for the centered-square input family at any fixed shift ratio, including the critical boundary. The Lean declaration result proves the negation of Karp's universal statement by the case n = 20 and sufficiently large equal shifts. An integer check certifies the concrete case n = 20 and shifts 1000.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/e277c80d045570daf43bd03b4e313f7ce457b4e2/D5/S3/Analytic/SeriesInequalities/KarpRisingFactorialHurwitzRefutation.lean"
+}

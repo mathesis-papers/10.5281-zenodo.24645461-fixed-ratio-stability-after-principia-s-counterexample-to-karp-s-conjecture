@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 65920,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "725882dd4730d17ea6766167bc1d9b2147159feb39161b963b5b13e6a0a8d0bb",
+      "sha256": "725882dd4730d17ea6766167bc1d9b2147159feb39161b963b5b13e6a0a8d0bb"
+    },
+    "source": {
+      "bytes": 8343,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "cbcfe8c28d980969c3b77c8cad3204925b190d7c3655f6504cd813c743e10172",
+      "sha256": "cbcfe8c28d980969c3b77c8cad3204925b190d7c3655f6504cd813c743e10172"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending the counterexample of Principia Math In Progress (public by 27 October 2026, MathDB 323157, Task 1) to Karp's Hurwitz-stability Conjecture 2 (arXiv:1203.1482v1, p. 2), we give an exact right-half-plane root count for a family at sufficiently large shifts of any fixed positive ratio. At a critical ratio the roots that limit to the imaginary axis move to the left. Equal shifts maximize the count, and instability in the family is possible from n = 20 onwards. The inputs are Pólya frequency sequences and the polynomials have positive coefficients.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "e277c80d045570daf43bd03b4e313f7ce457b4e2",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/e277c80d045570daf43bd03b4e313f7ce457b4e2/D5/S3/Analytic/SeriesInequalities/KarpRisingFactorialHurwitzRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 65920,
+      "sha256": "725882dd4730d17ea6766167bc1d9b2147159feb39161b963b5b13e6a0a8d0bb",
+      "url": "/api/v1/collected-papers/karp1203/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-11-29T07:02:00.523321176Z",
+    "record": "karp1203",
+    "repository_name": "karp1203",
+    "source": {
+      "bytes": 8343,
+      "sha256": "cbcfe8c28d980969c3b77c8cad3204925b190d7c3655f6504cd813c743e10172",
+      "url": "/api/v1/collected-papers/karp1203/files/source?version=2"
+    },
+    "title": "Fixed-ratio stability after Principia's counterexample to Karp's Conjecture 2",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-11-29T07:02:00.523321176Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "karp1203"
+  }
+}
